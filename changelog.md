@@ -1,3 +1,8 @@
+## 17.0.2.300
+
+* Updated 28 camera files and added Cam2 and Cam3 PDAF parameters from ColorOS `PKX110_17.0.3.300` for OxygenOS `CPH2723_17.0.2.300`.
+* Verified rear camera at 1×, 2× and 4×, front camera, adjustable flashlight brightness and correct camera and battery information in About phone on one converted OnePlus 13T.
+
 ## CPH2723_17.0.0.201-local
 
 * Updated 35 camera ODM files from ColorOS `PKX110_17.0.1.201(CN01) F.18` for OxygenOS `CPH2723_17.0.0.201`.

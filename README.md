@@ -1,15 +1,25 @@
-# OnePlus 13T Camera Fix for OxygenOS 17.0.0.201
+# OnePlus 13T Camera Fix for OxygenOS 17.0.2.300
 
-My fork of [kinginu's OnePlus 13T Camera Fix](https://github.com/kinginu/oneplus13t-fix-camera), updated for the Chinese OnePlus 13T (PKX110) after converting it to OnePlus 13s OxygenOS `CPH2723_17.0.0.201`.
+This Magisk module restores camera functionality on the Chinese OnePlus 13T (PKX110) converted to OnePlus 13s OxygenOS `CPH2723_17.0.2.300`. It mounts selected ColorOS ODM files at boot.
 
-The module mounts selected ODM files from ColorOS over their OxygenOS counterparts at boot. This update refreshes 35 camera files from `PKX110_17.0.1.201(CN01) F.18`. I installed the module through Magisk and confirmed the camera works on my phone running `CPH2723_17.0.0.201`.
+Version `17.0.2.300` updates 28 camera files from `PKX110_17.0.3.300` and adds the Cam2 and Cam3 PDAF parameter files.
+
+## Tested on one converted OnePlus 13T
+
+- The rear camera works at 1×, 2× and 4×.
+- The front camera works.
+- The flashlight turns on and brightness can be adjusted.
+- **About phone** shows the correct camera specifications and battery capacity.
 
 ## Installation
 
-1. Download `oneplus13t-fix-camera-CPH2723_17.0.0.201.zip` from the [releases page](https://github.com/Mainz0412/oneplus13t-fix-camera/releases).
-2. In Magisk, open **Modules**, choose **Install from storage**, select the ZIP, and reboot.
+1. Check that your OxygenOS build is `CPH2723_17.0.2.300`.
+2. Download [oneplus13t-fix-camera-17.0.2.300.zip](https://github.com/Mainz0412/oneplus13t-fix-camera/releases/download/17.0.2.300/oneplus13t-fix-camera-17.0.2.300.zip). Skip GitHub’s automatic source archives.
+3. In Magisk, select **Modules → Install from storage**, choose the ZIP and reboot.
 
-The ZIP keeps the original module ID, so Magisk installs it in place of the existing camera fix. If you run into problems, disable the module in Magisk and reboot.
+The module ID is unchanged, so Magisk can upgrade the previous version in place. If you encounter problems, disable the module in Magisk and reboot.
+
+**SHA-256** `b6b25ef0ade060e2ecb968b3883c0adc986639f31cc6121ec295e19c540bb9e9`
 
 ## Known Issue: Photos Turn Black After Capture (KernelSU / APatch)
 If a captured photo looks fine for about a second and then fades to pure black — while **Pro mode, video recording, and third-party camera apps work normally** — your root manager is hiding this module's files from the camera app.

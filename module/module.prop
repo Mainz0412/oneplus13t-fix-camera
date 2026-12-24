@@ -1,6 +1,6 @@
 id=oneplus13t-fix-camera
 name=Fixes camera for OnePlus 13T
-version=CPH2723_17.0.0.201-local
-versionCode=18
+version=17.0.2.300
+versionCode=19
 author=mainz
 description=Fix camera for OnePlus 13T on OxygenOS.
